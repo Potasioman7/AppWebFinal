@@ -1,0 +1,11 @@
+<body>
+  <div class="image-container">
+    <a *ngFor="let image of images"
+        [routerLink]="image.route"
+        class="image-link"
+        [title]="image.alt">
+
+      <img [src]="image.url" [alt]="image.alt" class="square-image">
+    </a>
+  </div>
+</body>

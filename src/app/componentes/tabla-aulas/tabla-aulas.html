@@ -1,0 +1,22 @@
+<h2>Lista de salones:</h2>
+
+<p *ngIf="isLoading">Cargando datos...</p>
+
+<table *ngIf="!isLoading && datos.length > 0">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Cupo</th>
+      </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let dato of datos">
+      <td>{{ dato.IDSalon }}</td>
+      <td>{{ dato.Nombre }}</td>
+      <td>{{ dato.Cupo }}</td>
+    </tr>
+  </tbody>
+</table>
+
+<p *ngIf="!isLoading && datos.length === 0">No se encontraron datos.</p>

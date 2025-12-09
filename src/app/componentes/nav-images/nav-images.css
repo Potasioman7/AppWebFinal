@@ -1,0 +1,38 @@
+body {
+    background-color: #e6ceb3;
+}
+
+/* Contenedor principal para alinear las tres imágenes */
+.image-container {
+  display: flex; /* Usamos Flexbox para alinear los elementos horizontalmente */
+  justify-content: space-around; /* Distribuye el espacio entre y alrededor de los elementos */
+  gap: 15px; /* Espacio entre las imágenes */
+  max-width: 900px; /* Limita el ancho del contenedor, ajústalo según necesites */
+  margin: 20px auto; /* Centra el contenedor en la página */
+}
+
+/* El enlace que envuelve cada imagen */
+.image-link {
+  display: block;
+  flex: 1 1 30%; /* Hace que cada enlace ocupe aproximadamente un tercio del espacio */
+  overflow: hidden; /* Importante para el efecto de la imagen cuadrada */
+  border-radius: 8px; /* Opcional: bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Opcional: sombra para realzar */
+  transition: transform 0.3s ease; /* Transición para el hover */
+}
+
+/* Efecto al pasar el mouse */
+.image-link:hover {
+  transform: translateY(-5px); /* Desplaza ligeramente hacia arriba */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para la imagen */
+.square-image {
+  width: 100%; /* La imagen ocupa todo el ancho del enlace */
+  /* El truco para que sea cuadrada: usamos 'aspect-ratio' */
+  aspect-ratio: 1 / 1;
+  height: auto; /* Ajuste automático de la altura */
+  object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+  display: block;
+}

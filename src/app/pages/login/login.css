@@ -1,0 +1,80 @@
+body {
+    background-color: #e6ceb3;
+}
+.login-container {
+    /* 1. Ocupar el 100% del ancho */
+    width: 100%;
+
+    /* 2. Ocupar el 100% de la altura de la ventana (viewport height) */
+    min-height: 100vh;
+
+    /* 3. Activar Flexbox */
+    display: flex;
+
+    /* 4. Centrar contenido horizontalmente */
+    justify-content: center;
+
+    /* 5. Centrar contenido verticalmente */
+    align-items: center;
+
+}
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Importante para que el padding no afecte el ancho */
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  background-color: black; /* Color primario, puedes cambiarlo */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #E07158;
+}
+
+button[type="submit"]:disabled {
+  background-color: #9da8af;
+  cursor: not-allowed;
+}
+
+/* Estilo para los mensajes de validación */
+.alert-danger {
+  color: #dc3545;
+  font-size: 0.85em;
+  margin-top: 5px;
+}

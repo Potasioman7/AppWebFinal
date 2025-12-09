@@ -1,0 +1,19 @@
+table {
+  width: 100px;
+  border-collapse: collapse;
+}
+
+table th {
+  background-color: #E0C458;
+  color: #333;
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+table td {
+  background-color: white;
+  color: #333;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+}

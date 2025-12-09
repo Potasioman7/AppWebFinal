@@ -1,0 +1,21 @@
+.app-header {
+  /* Color de fondo: E08958 */
+  background-color: #E08958; 
+  padding: 15px 20px; /* Relleno superior/inferior y lateral */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+  display: flex; /* Para alinear el contenido */
+  align-items: center; /* Centra verticalmente el contenido */
+}
+
+.brand-title {
+  color: black; /* Color del texto blanco para buen contraste */
+  font-size: 1.5em; /* Tamaño de fuente más grande */
+  font-weight: bold; /* Texto en negrita */
+  text-decoration: none; /* Eliminar el subrayado de los links */
+  cursor: pointer; /* Indica que es clickable */
+}
+
+/* Estilo para el hover (opcional, mejora la experiencia) */
+.brand-title:hover {
+  background-color: #E07158;
+}
